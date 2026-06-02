@@ -1,0 +1,10 @@
+# Build artifacts
+*.o
+terminal
+terminal.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
